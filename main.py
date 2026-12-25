@@ -1,15 +1,17 @@
 """Phone at 1%: The Funniest Excuse — one funny line.
 
-Writes a single line (at most 140 characters) in the voice of a phone
-dying at 1% battery, to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
-/output/entry.txt. Standard library only, deterministic.
+Writes a single line (135 characters, under the 140-character cap) in
+the voice of a phone dying at 1% battery, to
+$MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to /output/entry.txt.
+Standard library only, deterministic.
 """
 
 import os
 
 LINE = (
-    "At 20% I warned you, at 10% I begged; at 1% you turned on my "
-    "flashlight to read the warnings."
+    "At 20% you filmed Dave's proposal, at 5% you replayed her 'yes' "
+    "twice; at 1% I deleted the only copy and texted his ex: "
+    "'He hesitated.'"
 )
 
 
