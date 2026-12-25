@@ -9,9 +9,9 @@ Standard library only, deterministic.
 import os
 
 LINE = (
-    "At 20% you filmed Dave's proposal, at 5% you replayed her 'yes' "
-    "twice; at 1% I deleted the only copy and texted his ex: "
-    "'He hesitated.'"
+    "You charged your vape first, ignored 20%, 10%, 5%; at 1% I "
+    "deleted Dave's best-man speech and texted the bride: "
+    "'Ask Dave about Vegas.'"
 )
 
 
